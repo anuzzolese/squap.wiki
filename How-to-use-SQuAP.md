@@ -1,0 +1,1 @@
+As a usage example of the SQuAP ontology, we show a real world example consisting in the evaluation of a banking application by means of the Goal-Question-Metric (GQM) approach. GQM denes a measurement model on three levels i.e. Conceptual level (Goal), Operational level (Question), Quantitative level (Metric). 
